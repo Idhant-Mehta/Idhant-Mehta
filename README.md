@@ -1,112 +1,86 @@
 <div align="center">
 
-<a href="https://github.com/Idhant-Mehta">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=750&lines=Hi+%F0%9F%91%8B%2C+I'm+Idhant+Mehta;Robotics+%26+Artificial+Intelligence+Engineer;Machine+Learning+%26+Deep+Learning+Enthusiast;Computer+Vision+%26+Generative+AI+Developer;Building+Intelligent+%26+Autonomous+Systems" alt="Typing SVG" />
-</a>
+<h1>Hi, I'm Idhant Mehta 👋</h1>
 
-<p align="center">
-  <b>B.E. Robotics & Artificial Intelligence @ Thapar Institute of Engineering & Technology</b>
+<h3>Robotics & AI Undergraduate | Applied Machine Learning | Computer Vision</h3>
+
+<p>B.E. Robotics & Artificial Intelligence · Thapar Institute of Engineering & Technology · Class of 2027</p>
+
+<p>
+  <a href="https://idhantmehta.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0EA5E9?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/idhant-mehta-1645aa278/"><img src="https://img.shields.io/badge/LinkedIn-2563EB?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:idhantmehta@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
-<p align="center">
-  <a href="mailto:idhantmehta@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-  </a>
-  <a href="https://www.linkedin.com/in/idhant-mehta-1645aa278/">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="https://github.com/Idhant-Mehta">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-  </a>
-  <a href="https://resume-website-kappa-sable.vercel.app/">
-    <img src="https://img.shields.io/badge/Portfolio-4CAF50?style=for-the-badge&logo=appveyor&logoColor=white" alt="Website"/>
-  </a>
-</p>
+<p><b>Building intelligent systems, from data and perception to working prototypes.</b></p>
 
 </div>
 
 ---
 
-## 👨‍💻 About Me
+## About me
 
-I'm a  **Robotics & Artificial Intelligence Engineering student** interested in building intelligent systems using **Machine Learning, Deep Learning, Computer Vision, Generative AI, and Robotics**.
+I'm a final-year engineering student interested in applied AI, computer vision and robotics. I work with Python, machine learning models, vision pipelines and robotic simulations, and enjoy turning research concepts into practical applications.
 
-I enjoy turning ideas into working systems — from training ML models and building computer vision pipelines to developing **ROS 2 robotic simulations** and AI-powered applications.
+- **Machine learning:** classification, regression, feature engineering and model evaluation.
+- **Computer vision:** object detection, instance segmentation and geometric grasp planning.
+- **Robotics:** ROS 2, Gazebo, perception and autonomous navigation.
+- **Generative AI:** retrieval-augmented generation (RAG), LLM workflows and AI agents.
 
-Currently, I'm focused on strengthening my skills in **Machine Learning, Deep Learning, Computer Vision, Generative AI, and Autonomous Robotics**.
+## Selected projects
 
----
+| Project | What it explores | Tools |
+| :--- | :--- | :--- |
+| **[GraspSeg](https://github.com/Idhant-Mehta/graspseg-robot-vision)** | Team project on cluttered-scene instance segmentation, PCA-based grasp pose estimation and an interactive 3D simulation. | YOLO11, PyTorch, OpenCV |
+| **[FireScout / R.E.S.C.U.E.](https://github.com/Idhant-Mehta/Project-R.E.S.C.U.E.)** | Experimental search-and-rescue rover prototype with fire/smoke detection, person tracking and a monitoring dashboard. | Python, YOLO, Raspberry Pi |
+| **[Goodbean](https://github.com/Idhant-Mehta/ai-expense-tracker-and-spending-coach)** | Local-first expense analytics with merchant categorization, recurring payment detection and unusual-spend flags. | scikit-learn, Pandas, Streamlit |
+| **[AI Research Assistant](https://github.com/Idhant-Mehta/ai-research-assistant)** | PDF research assistant prototype with semantic retrieval, citation-aware responses and multi-agent orchestration. | LangGraph, LangChain, ChromaDB |
+| **[CodeGrade](https://github.com/Idhant-Mehta/Code-Grade)** | AI-assisted coding quiz platform with question generation, teacher/student workflows and performance analytics. | React, TypeScript, Supabase |
 
-## 🚀 What I Work On
+## Open-source contributions
 
-*   🤖 **Robotics & ROS 2** — Developing robotic simulations using ROS 2, Gazebo, URDF, RViz, LiDAR and navigation concepts.
-*   🧠 **Machine Learning** — Building classification, regression and predictive ML pipelines using scikit-learn and XGBoost.
-*   🔥 **Deep Learning** — Working with PyTorch and neural network architectures for computer vision and deep learning applications.
-*   👁️ **Computer Vision** — Developing real-time object detection, pose estimation, and vision systems using YOLO, OpenCV, and MediaPipe.
-*   ⚡ **Generative AI** — Exploring LLM applications, RAG pipelines, vector databases and AI agents.
-*   🚀 **AI Applications** — Interested in developing practical AI systems that solve real-world problems.
+[**pandas-dev/pandas · PR #73181**](https://github.com/pandas-dev/pandas/pull/73181)
 
----
+Submitted a fix for an extra empty monthly resampling bin when the last timestamp falls on a right-closed month-start boundary. Added regression tests covering boundary behavior and time zones.
 
-## 🛠️ Tech Stack
+[View the linked issue #55284](https://github.com/pandas-dev/pandas/issues/55284) · [View pull request and current review status](https://github.com/pandas-dev/pandas/pull/73181)
 
-**💻 Programming Languages**
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=white" />
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" />
-</p>
+## Technical toolkit
 
-**🤖 Robotics & Simulation**
-<p>
-  <img src="https://img.shields.io/badge/ROS2-22314E?style=for-the-badge&logo=ros&logoColor=white" />
-  <img src="https://img.shields.io/badge/Gazebo-FF8C00?style=for-the-badge&logo=gazebo&logoColor=white" />
-</p>
+**Languages & data**
 
-**🧠 Machine Learning & Deep Learning**
-<p>
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" />
-  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" />
-  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white" />
-  <img src="https://img.shields.io/badge/XGBoost-189FDD?style=for-the-badge&logo=xgboost&logoColor=white" />
-  <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" />
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
-  <img src="https://img.shields.io/badge/SciPy-8CAAE6?style=for-the-badge&logo=scipy&logoColor=white" />
-  <img src="https://img.shields.io/badge/Matplotlib-11557c?style=for-the-badge&logo=python&logoColor=white" />
-</p>
+`Python` · `C` · `SQL` · `NumPy` · `Pandas` · `SciPy` · `Matplotlib`
 
-**👁️ Computer Vision**
-<p>
-  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" />
-  <img src="https://img.shields.io/badge/YOLO-00FFFF?style=for-the-badge&logo=yolo&logoColor=black" />
-  <img src="https://img.shields.io/badge/MediaPipe-049EEA?style=for-the-badge&logo=google&logoColor=white" />
-  <img src="https://img.shields.io/badge/TorchVision-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" />
-  <img src="https://img.shields.io/badge/Pillow-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-</p>
----
+**Machine learning & deep learning**
 
+`PyTorch` · `TensorFlow` · `scikit-learn` · `XGBoost` · `CatBoost` · `Hugging Face`
 
-## 📊 GitHub Statistics
+**Vision & robotics**
+
+`OpenCV` · `YOLO` · `MediaPipe` · `TorchVision` · `Pillow` · `ROS 2` · `Gazebo`
+
+**AI applications & tooling**
+
+`LangChain` · `LangGraph` · `Streamlit` · `Git` · `Docker`
+
+## GitHub activity
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Idhant-Mehta&base=300" alt="Profile Views" />
+  <img src="https://github-readme-stats.vercel.app/api?username=Idhant-Mehta&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub activity statistics" width="48%">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Idhant-Mehta&layout=compact&theme=tokyonight&hide_border=true" alt="Repository language distribution" width="48%">
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Idhant-Mehta&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Idhant-Mehta&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" width="48%" />
+  <a href="https://github.com/Idhant-Mehta?tab=repositories">All repositories</a> · <a href="https://github.com/Idhant-Mehta?tab=achievements">GitHub achievements</a>
 </p>
+
+## Currently exploring
+
+Model evaluation and reproducibility · Deep learning for visual perception · Reinforcement learning · Agentic AI and RAG
 
 ---
 
-## 🎯 Current Focus & Learning
-
-**Current Focus:**
-- [ ] ROS 2 & Gazebo — Robotics simulation and autonomous navigation
-- [ ] Computer Vision — Object detection and real-time tracking
-- [ ] Machine Learning — Advanced ML models and GPU-accelerated workflows
-- [ ] Generative AI — RAG systems, LLM applications and AI agents
-- [ ] Reinforcement Learning — Simulation-based robotic control
-- [ ] Advanced Deep Learning — Building and deploying complex vision models
-
+<p align="center">
+  <b>Open to AI/ML, computer vision and applied robotics opportunities.</b><br>
+  <a href="https://idhantmehta.vercel.app/">Portfolio</a> · <a href="https://www.linkedin.com/in/idhant-mehta-1645aa278/">LinkedIn</a> · <a href="mailto:idhantmehta@gmail.com">Get in touch</a>
+</p>
